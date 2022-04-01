@@ -1,1 +1,7 @@
 # Checkpoint 0 Post
+
+For this report I chose to talk about the faker.js and color.js verge article at: https://www.theverge.com/2022/1/9/22874949/developer-corrupts-open-source-libraries-projects-affected.
+
+This article was very interesting and I am surprised I did not hear of this when it happened. While events like tis do not occur too often, I think that this event shows an issues with companies relying on open source software and libraries. It is always possible that the author of the open source library could add malicious code, and get it passed reviewers and checking systems. A potential catastrophe that could occur from this is if a security system relied on these libraries and it results in a vulnerability. 
+
+A workaround of automatically updating packages from, for example, npm--is to build these packages/libraries from source and stay at a specific version of the library. This way, a malicious updated won't be accidently downloaded and the source code can be viewed locally. The disadvantage to this approach is that it might hinder development efficiency for intermediate developers, but is definitely a good approach in the industry when trying to avoid similar issues to what happened with Color.js and Faker.js.
